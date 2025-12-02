@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadanie3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label Text="Wpisz notatke"></Label>
+            <Editor
+                x:Name="NoteEditor"
+                AutoSize="TextChanges"
+                HeightRequest="200"
+                Placeholder="Wpisz notatke tutaj..." />
+
+            <Button
+                Text="Zapisz notatke"
+                Clicked="OnSaveClicked" />
+
+            <Button
+                Text="Wczytaj notatke"
+                Clicked="OnLoadClicked">
+            </Button>
+            <Button
+                Text="Usun notatke"
+                Clicked="OnDeleteClicked">
+
+            </Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
